@@ -1,0 +1,20 @@
+{
+  "GSE241092_countData_allSamples.csv.gz": {
+    "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE241nnn/GSE241092/suppl/GSE241092_countData_allSamples.csv.gz",
+    "sha256": "35bed2c6f27580e01ae1f30c7ebe61812c43f0dc5ce151391199d9e2125b3953",
+    "bytes": 134428473,
+    "verified": "2026-11-26"
+  },
+  "GSE241092_region_annotations.csv.gz": {
+    "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE241nnn/GSE241092/suppl/GSE241092_region_annotations.csv.gz",
+    "sha256": "52b04461e7e8c0a62270c6984876f3ffd9c1e0d012c306f7911caea160d8f770",
+    "bytes": 2929127,
+    "verified": "2026-11-26"
+  },
+  "GSE241092_series_matrix.txt.gz": {
+    "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE241nnn/GSE241092/matrix/GSE241092_series_matrix.txt.gz",
+    "sha256": "577f6449a729ef48e48c96c81df164bae826a63dffaa18550196eb6909a056f7",
+    "bytes": 53733,
+    "verified": "2026-11-26"
+  }
+}
