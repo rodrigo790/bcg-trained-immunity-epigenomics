@@ -10,7 +10,7 @@ Verify GRCh38 and match baseline and follow-up libraries by individual. Require 
 
 ## Interpretation and scope
 
-Bulk PBMC measurements combine cell proportions and within-cell changes. The count model is a Python implementation of a conditional Poisson contrast. Baseline effect modification and a DESeq2 sensitivity fit remain open.
+Bulk PBMC measurements combine cell proportions and within-cell changes. The count model is a Python implementation of a conditional Poisson contrast. A DESeq2 sensitivity fit remains open.
 
 ## Primary output
 
@@ -19,3 +19,6 @@ Bulk PBMC measurements combine cell proportions and within-cell changes. The cou
 ## Source
 
 [Study or method](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE241092)
+
+
+The exploratory moderator is baseline mean accessibility across eligible chromosome 22 peaks. Regress within-person change on the standardized baseline score for a systematic 1% sample of eligible peaks on other chromosomes. The [moderation results](../results/baseline_moderation.csv) report BH-adjusted tests by visit. The observational moderator can reflect technical or composition differences.
